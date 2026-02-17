@@ -1,0 +1,19 @@
+"Test Case: Site Level Finance Dashboard – UI, Data Visualization, Hover, and Filter Validation",Action,Test Data,Expected Result
+,Open the Site Level Dashboard,URL / App Access,Dashboard loads without errors and all widgets are visible
+,"Verify Header, Title, and Branding",N/A,"Header, “Professional Operations Command Center”, and layout appear correctly aligned"
+,Validate All KPI widgets UI alignment,N/A,"Revenue, Gross Margin, Gross Margin %, Total AR, and DSO widgets are properly aligned and readable"
+,"Check Font size, labels, and number formatting",Values in Millions/Billions,All values display proper currency/percentage format without truncation
+,Verify Graph and chart rendering,Monthly Trend charts,All charts load correctly without distortion or overlap
+,Hover on Revenue Trend chart data point,Any month,"Tooltip displays Month, Actual, Budget, and PY values correctly"
+,Hover on Gross Margin Trend chart,Any data point,Tooltip shows correct corresponding values without delay
+,Hover on DSO / Time to Collect chart,Any point,Tooltip displays correct metric and values clearly
+,Apply Year filter,Change year value,"All KPIs, tables, and charts refresh according to selected year"
+,Apply Month filter,Select different month,Dashboard visuals update and show filtered data correctly
+,Apply Region / Area / Profit Center filter,Change dropdown values,All widgets and charts update consistently with selected filters
+,Apply Multiple filters together,Year + Month + Region,Cross-filtering works correctly and data remains consistent across widgets
+,Click Clear All Filters,N/A,All filters reset to default and dashboard reloads original dataset
+,Validate Data consistency between KPI and table,Compare Revenue KPI vs Table,KPI values match table totals for selected filters
+,Validate Color indicators and arrows,Increase/Decrease values,"Green shows positive, Red shows negative, icons aligned correctly"
+,Check Table UI and scrolling behavior,Large dataset,Table scroll works smoothly and columns remain aligned
+,Verify No text truncation in widgets and labels,Long/large numeric values,All text and values fully visible without clipping
+,Validate Dashboard responsiveness/visual stability,NA,Layout remains stable and visuals reload correctly
